@@ -21,8 +21,10 @@
     - https://qiita.com/shizuma/items/ce9e863e9c94e88e0a57
 
 ### 共通化
-- model,controller,view それぞれの共通化方法を説明
+- model, controller, view それぞれの共通化方法を説明
 - mix-in
     - ActiveSupport::Concern
 - sti
     - 共通機能を基底クラスに
+
+### 新しい構造を追加
